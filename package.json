@@ -17,7 +17,7 @@
     "intersection-observer": "^0.12.2",
     "lucide-react": "^0.378.0",
     "lucide-svelte": "^0.378.0",
-    "next": "^15.0.0",
+    "next": "15.0.7",
     "next-cloudinary": "^6.16.0",
     "react": "^18",
     "react-dom": "^18",
